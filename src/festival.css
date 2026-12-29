@@ -1,0 +1,87 @@
+/* The festival stage */
+:root{--paper:#870b19;--ink:#501b12;--gold:#f9d58b;--rim:#ffc777;--glow:#ff802f;--ease:cubic-bezier(.21,.78,.26,1)}
+body{background:radial-gradient(ellipse at 52% -6%,#ed3b28 0%,transparent 51%),radial-gradient(ellipse at 46% 58%,#d72519 0%,#b20f1a 50%,#840718 94%,#710514 100%)}
+.decor:before,.decor:after{content:'';position:absolute;inset:0;pointer-events:none}
+.decor:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='48' fill='none' stroke='%23f69b47' stroke-width='.8'%3E%3Cpath d='M0 0 42 24 84 0M0 48 42 24 84 48M0 0V48M84 0V48M42 0V48M0 0 14 24 0 48M84 0 70 24 84 48M14 24 42 0 70 24 42 48 14 24ZM0 0 42 48 84 0M0 48 42 0 84 48'/%3E%3C/svg%3E");opacity:.087;mask-image:linear-gradient(120deg,black,transparent 49%,#000 100%)}
+.decor:after{background:radial-gradient(ellipse 40% 39% at 0 0,#ffc35035,transparent 78%),radial-gradient(ellipse 40% 39% at 100% 0,#ffc35035,transparent 78%),radial-gradient(ellipse 62% 50% at 50% 100%,#4f001e66,transparent 83%);z-index:-1}
+.sky{position:absolute;overflow:hidden;mask-image:linear-gradient(90deg,black 8%,#000c 24%,#0002 36%,#0002 64%,#000c 76%,black 92%)}.sky i{position:absolute;display:block;width:var(--s);height:var(--s);background:#ffda83;box-shadow:0 0 8px #ffbf39;border-radius:50%;opacity:var(--op)}
+.sky .spark{clip-path:polygon(50% 0,61% 37%,98% 50%,61% 62%,50% 100%,39% 62%,2% 50%,39% 37%);background:#ffeda4}
+.sky .bokeh{background:radial-gradient(#ffda8555,#ff9c220a 67%);box-shadow:0 0 12px #ffad2e70}.sky .fleck{border-radius:1px;height:calc(var(--s) * 1.85);rotate:40deg;box-shadow:none}
+.lamp{transform-origin:50% 17%;filter:drop-shadow(0 12px 10px #5d000f44)}.l1{left:5.8%}.l2{right:5.8%}.l3,.l4{opacity:.96}.l3{left:17%}.l4{right:17%}
+.branch{bottom:27%;width:clamp(120px,12vw,240px);opacity:.86}.branch.left{left:-9px}.branch.right{right:-9px;bottom:31%;transform:scaleX(-1)}
+.ground{width:min(40%,87vh,900px);bottom:-9px;mask-image:linear-gradient(to right,#000 46%,#000a 59%,transparent 81%)}.ground.left{left:-8px}.ground.right{right:-8px}
+.firework{position:absolute;color:#ffd477;opacity:.46;aspect-ratio:1;pointer-events:none;transform-origin:center}.firework svg{overflow:visible;width:100%;height:100%;display:block}.fan{transform-origin:center}
+.fw1{width:13%;left:10.4%;top:29%;--offset:-1.8s}.fw2{width:14.6%;right:9%;top:35%;--offset:-5.8s}.fw3{width:6.8%;left:2.2%;top:45.5%;--offset:-4.4s}.fw4{width:6.8%;right:17.5%;top:19%;--offset:-.54s}
+.heading{color:#ffdd92;position:relative;filter:drop-shadow(0 4px 7px #63000955)}
+h1{position:relative;-webkit-text-stroke:.011em #ffd896;color:#ffc573;text-shadow:0 .025em #b34d15,0 .05em #801411,0 .07em .12em #5a001081;padding:0 .03em .045em}
+h1:after{content:attr(data-heading);position:absolute;inset:0;padding:inherit;color:transparent;-webkit-text-stroke:0;text-shadow:none;background:linear-gradient(175deg,#ffbd62 0%,#fffbd0 23%,#ffe59d 43%,#ffc367 67%,#fff5ab 85%,#ffe098 100%);-webkit-background-clip:text;background-clip:text}
+.seal{background:linear-gradient(145deg,#f02f16,#ae0712);color:#ffecb1;box-shadow:inset 0 0 0 1px #ffe0a1,0 0 0 1px #f19632,0 2px 6px #931004aa}
+.heading>svg{color:#ffd886;opacity:.92;stroke-width:2}
+#calc{background:radial-gradient(ellipse 100% 65% at 45% 0,#ff5638aa 0,transparent 80%),linear-gradient(150deg,#ed311e,#c91017 58%,#a90813 99%);border:2px solid transparent;background-clip:padding-box;box-shadow:inset 0 2px 2px #ff8f6b,inset 1px -4px 4px #850414a1,0 0 0 1px #f7a046,0 5px 0 0 #820911,0 8px 0 -1px #560616,0 12px 12px -5px #630011a1,0 23px 52px -12px #500015b8}
+#calc:before{border:1px solid #ffc265af;box-shadow:inset 0 0 0 2px #a619142d}
+#calc:after{content:'';position:absolute;inset:-2px;border:2px solid transparent;border-radius:inherit;pointer-events:none;background:linear-gradient(133deg,#f6a84a 1%,#ffeeb8 10%,#e69a45 25%,#fdcf7a 42%,#ffeca8 53%,#e48926 72%,#ffda8b 91%,#ec963b) border-box;mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);mask-composite:exclude;-webkit-mask-composite:xor}
+.tools{color:#fff2c7}.switch{position:relative;background:linear-gradient(175deg,#940112,#ba1517);box-shadow:inset 0 2px 5px #6300109c,0 1px #ffc07b8e;isolation:isolate}
+.switch:before{content:'';position:absolute;left:3px;top:3px;bottom:3px;z-index:-1;width:calc(50% - 3px);border-radius:inherit;background:linear-gradient(#fff9dc,#ffe3a5);box-shadow:inset 0 1px 1px #fff3d3,0 2px 3px #8303147a;transition:transform .28s var(--ease)}
+[data-sex="0"] .switch:before{transform:translateX(100%)}.switch [aria-pressed=true]{background:none;box-shadow:none;color:#aa1115}.switch button{transition:color .21s}
+.tool-right{display:flex;align-items:center;gap:12px}#motion{border-radius:50%;width:34px;height:34px;border:1px solid #ffc8827d;background:#9a071431;color:#ffe9a9}#motion svg{width:20px;height:20px}#motion[aria-pressed=false] .on,#motion[aria-pressed=true] .off{display:none}
+#records{color:#fff2c7}.screen{border:1px solid #ffe4ab;background:linear-gradient(106deg,#fff9ed 0%,#fff3d9 56%,#ffe2af 100%);box-shadow:0 1px 1px #ff8f4a,0 0 0 3px #9b0913,inset 0 4px 12px #cd6f2724}
+.scenery{position:absolute;right:0;bottom:-1px;height:100%;max-height:calc(var(--display) + 6px);width:auto;max-width:70%;z-index:-2;pointer-events:none;opacity:.89}
+.maskot{z-index:-1;height:90%;bottom:-1px}.maskot svg{overflow:visible}.maskot .ln-head{transform-origin:95px 130px}
+.screen.filled .maskot{height:90%}#title{color:#8c2714;letter-spacing:.025em}.filled #title{color:#bc1712}#detail,#chain{color:#8a5333}#perspective{color:#7f442a}
+#keys button{overflow:hidden;background:linear-gradient(147deg,#fffdf8 12%,#fff9ec 58%,#ffecc8);box-shadow:inset 0 1px 1px white,inset 0 -1.5px 1px #ffc777,0 3px 0 #e6a35e,0 5px 0 #8a1110,0 6px 10px #71031470;color:#592718;transition:transform .21s var(--ease),box-shadow .2s,filter .25s,opacity .22s}
+#keys button:before{content:'';position:absolute;inset:3px;border-radius:calc(17px - 3px);pointer-events:none;border:1px solid #e8af5c3b}
+#keys svg{filter:drop-shadow(0 2px 2px #7f24091f);transform-origin:50% 86%}
+#keys button:disabled{filter:saturate(.54);opacity:.64}
+.actions button{overflow:hidden;background:linear-gradient(155deg,#dd2b20 5%,#a80814 86%);box-shadow:inset 0 0 0 1.2px #ffad61bb,inset 0 2px 4px #ff654495,0 3px 0 #830510,0 6px 8px #6e001265;color:#fff2cf}
+#invert{box-shadow:inset 0 0 0 1.5px #ffe7a1,inset 0 3px 4px #fff4bc,0 3px 0 #c66c14,0 5px 0 #8d0910,0 6px 10px #70031380;background:linear-gradient(162deg,#ffe695 0%,#fff2c5 19%,#ffda77 54%,#ffba41 90%);color:#762710}
+#invert:before{content:'';position:absolute;height:200%;width:25%;top:-20%;left:-45%;pointer-events:none;background:linear-gradient(90deg,#fff8df00,#fffdf39e,#fff6db00);transform:skewX(-25deg)}
+#keys button:enabled:active,.actions button:active{transition:transform .055s,box-shadow .055s;transform:translateY(3.5px) scale(.985);box-shadow:0 1px 0 #870415,0 2px 2px #7a081575}
+.shortcuts,.try,.try svg{color:#ffe3a5}.shortcuts button{background:#8d0b18d6;color:#fff2c3;border:1px solid #f3b6609e;box-shadow:inset 0 1px #ffd78c10,0 2px 4px #5200071f}
+.try:before,.try:after{background:#fbd07f99}#toast{background:#50000eee;color:#fff5cc;border:1px solid #ffce869c}
+dialog{border:1px solid #ffd38c;box-shadow:0 20px 80px #3f001698,0 0 0 3px #a21318}dialog::backdrop{background:#3a00126b;backdrop-filter:blur(6px)}.dialog-title{background:linear-gradient(158deg,#ed3b22,#b60318);color:#ffe9bb}
+@media(hover:hover){.shortcuts button:hover{color:#fff5d4;background:#cb261c;border-color:#ffd98e}#keys button:enabled:hover{box-shadow:inset 0 1px 1px white,inset 0 -1.5px 1px #ffc777,0 4px 0 #e6a35e,0 6px 0 #8a1110,0 11px 14px #71031483}#keys button:enabled:hover:before{border-color:#e8ae5a88}}
+@media(max-width:1260px){.fw1{left:5.5%}.fw2{right:3.5%}.fw4{right:15%}.fw3{left:1%}.l1{left:3%}.l2{right:3%}.branch{width:10vw}.ground{width:39%}}
+@media(max-width:960px){.l1{left:2%}.l2{right:2%}.branch{display:none}.fw1{left:14%;top:5%;width:10%}.fw2{top:5%;right:14%;width:10%}.fw3,.fw4{display:none}.ground{width:32%}}
+@media(max-width:700px){
+ .tools{margin-left:1px;margin-right:1px}.tool-right{gap:9px}#motion{width:31px;height:31px}#motion svg{width:18px;height:18px}
+ .screen{box-shadow:0 1px 1px #ff9e5c,0 0 0 2px #9a0812,inset 0 3px 7px #b3491f2a}.scenery{width:55%;max-width:55%;height:auto;mask-image:linear-gradient(to right,transparent 18%,#000 44%)}.maskot,.screen.filled .maskot{height:auto;width:33%;right:4px}
+ #keys button:before{border-radius:10px}.sky{width:100%;left:0}.ground{width:66%;bottom:-12px;mask-image:linear-gradient(to right,#000 40%,#000a 59%,transparent 80%)}.l1{left:.75%}.l2{right:.75%}.fw1,.fw2{width:13%}.fw1{top:1.5%;left:20%}.fw2{top:1.5%;right:20%}.fw3,.fw4{display:block;width:14%;top:auto;bottom:13%}.fw3{left:4%}.fw4{right:4%}
+ .shortcuts{position:relative;text-shadow:0 1px 2px #590317}.shortcuts button{background:#790213ab}.heading{filter:drop-shadow(0 3px 6px #6300093d)}
+}
+@media(max-width:360px){.tool-right{gap:5px}.scenery{width:49%}.maskot,.screen.filled .maskot{width:29%}#motion{width:28px;height:28px}}
+@media(max-width:700px) and (max-height:720px){.fw1,.fw2,.fw3,.fw4{display:none}.ground{bottom:-36px;opacity:.78}}
+@media(max-width:360px) and (max-height:619px){main{padding-bottom:12px}}
+/* Pace the stage lighting separately from input feedback. */
+html:not(.festive) *,html:not(.festive) *:before,html:not(.festive) *:after{animation:none!important;transition:none!important}
+html:not(.festive) .firework{opacity:.35}html:not(.festive) .sky i{opacity:calc(var(--op) * .78)}
+.festive .lamp{animation:sway 4.1s ease-in-out infinite alternate}
+.festive .l2{animation-duration:4.7s;animation-delay:-3.9s}.festive .l3{animation-duration:4.4s;animation-delay:-2.9s}.festive .l4{animation-duration:4.9s;animation-delay:-6.7s}
+@keyframes sway{from{transform:rotate(-4.4deg)}to{transform:rotate(4.4deg)}}
+.festive .sky i:nth-child(5n){animation:embers var(--dur) ease-in-out var(--delay) infinite alternate}
+.festive .sky .spark:nth-child(odd){animation:glint var(--dur) ease-in-out var(--delay) infinite}
+@keyframes embers{0%{transform:translate3d(-4px,24px,0);opacity:calc(var(--op) * .12)}55%{opacity:var(--op)}100%{transform:translate3d(12px,-36px,0);opacity:calc(var(--op) * .34)}}
+@keyframes glint{0%,100%{opacity:.16;transform:scale(.6) rotate(0deg)}20%{opacity:var(--op);transform:scale(1) rotate(21deg)}50%{opacity:.28;transform:scale(.7) rotate(45deg)}80%{opacity:var(--op);transform:scale(1.1) rotate(78deg)}100%{transform:scale(.6) rotate(90deg)}}
+.festive .firework{animation:burst 8.6s var(--offset) infinite;animation-timing-function:linear}
+@keyframes burst{0%{opacity:0;transform:translateY(10px) scale(.09)}3%{opacity:.92}11%{opacity:.69;transform:translateY(-2px) scale(.92)}19%{opacity:.32;transform:translateY(4px) scale(1.04)}28%,100%{opacity:0;transform:translateY(16px) scale(1.12)}}
+.festive .firework .fan1{animation:fan-out 8.6s var(--offset) infinite}
+@keyframes fan-out{0%,2%{opacity:0;transform:scale(.2)}6%{opacity:.95}19%,100%{opacity:0;transform:scale(1.23)}}
+.festive #invert:before{animation:sheen 8.2s 1.15s infinite ease-in-out}
+@keyframes sheen{0%{transform:translateX(0) skewX(-25deg)}15%,100%{transform:translateX(710%) skewX(-25deg)}}
+.festive dialog[open]{animation:dialog-in .26s var(--ease)}.festive dialog[open]::backdrop{animation:shade-in .2s ease-out}
+@keyframes dialog-in{from{opacity:0;transform:translateY(11px) scale(.963)}to{opacity:1;transform:none}}
+@keyframes shade-in{from{opacity:0}to{opacity:1}}
+.festive #toast:not([hidden]){animation:toast-in .23s var(--ease)}@keyframes toast-in{from{opacity:0;transform:translate(-50%,10px)}}
+.blessing{inset:0;position:absolute;pointer-events:none;overflow:hidden;z-index:1}
+.blessing i{position:absolute;left:0;top:0;width:var(--size);height:var(--size);background:linear-gradient(135deg,#ffc431,#e7791e);clip-path:polygon(50% 0,64% 36%,100% 50%,64% 63%,50% 100%,36% 63%,0 50%,36% 36%)}
+.blessing i:nth-child(3n){border-radius:50%;clip-path:none;background:#faaf22}
+@media(prefers-reduced-motion:reduce){html:not(.festive) button:active,html:not(.festive) button:hover,html:not(.festive) #keys button:hover svg{transform:none!important}}
+
+@media(max-width:700px){.sky i:nth-child(3n){display:none}.festive .sky i:nth-child(even){animation:none}.fw3,.fw4{bottom:13.7%;width:12%}}
+@media(max-width:360px){.tool-right{gap:3px}.switch button{width:42px}}
+.festive .ln-blink{transform-origin:63px 78px;animation:ln-close 5.9s 1.64s linear infinite}
+@keyframes ln-close{0%,1.9%,10%,100%{transform:scaleY(1)}3.6%,4.5%{transform:scaleY(.035)}6.8%{transform:scaleY(1.02)}}
+.festive .ln-ear{transform-origin:60px 48px;animation:ln-ears 7s ease-in-out infinite}.festive .ln-ear.ln-right{animation-delay:.13s}
+@keyframes ln-ears{0%,54%,64%,100%{transform:none}57%{transform:rotate(-10deg)}61%{transform:rotate(3deg)}}
+.festive .ln-stars use{transform-box:fill-box;transform-origin:center;animation:ln-glitter 3s ease-in-out infinite alternate}
+.festive .ln-stars use:nth-child(2){animation-delay:-2s}
+@keyframes ln-glitter{from{opacity:.5;scale:.67}to{opacity:1;scale:1.16}}

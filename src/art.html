@@ -1,0 +1,46 @@
+<div class="decor" aria-hidden="true">
+<svg class="art-source" xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+<defs>
+ {{LANTERN}}
+ <linearGradient id="goldfoil" x1="0" x2=".95" y1="0" y2=".1">
+  <stop stop-color="#e79940"/><stop offset=".24" stop-color="#ffd984"/><stop offset=".39" stop-color="#fff5b2"/><stop offset=".58" stop-color="#e5a24d"/><stop offset=".72" stop-color="#ffda85"/><stop offset="1" stop-color="#f19b3a"/>
+ </linearGradient>
+ <linearGradient id="silhouette" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c22c21"/><stop offset=".46" stop-color="#9f1016"/><stop offset="1" stop-color="#6b0713"/></linearGradient>
+ <linearGradient id="silhouette2" x1=".22" y1="0" x2=".38" y2="1"><stop stop-color="#ff5830"/><stop offset=".42" stop-color="#c0201c"/><stop offset="1" stop-color="#8d0513"/></linearGradient>
+ <g id="shine"><path d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1 -9 0Q-1-1 0-11"/></g>
+ <g id="littlecloud" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+  <path d="M4 32h57c16 0 17-17 7-18-1-10-17-15-24-4-6-1-11 3-11 8H17C7 18 7 26 13 26h40c9 0 8-9 3-9-3 0-4 2-4 4M28 40h42m7 0h6"/>
+ </g>
+ <g id="meiPetal"><path d="M0 0C-18-13-15-27-6-27Q-2-28 0-25Q3-28 7-27C14-26 17-11 0 0Z" fill="url(#goldfoil)"/><path d="M0-1l-5-16M0-1l3-11" stroke="#b94121" stroke-width="1.2"/><circle cx="-5" cy="-17" r="1.7" fill="#9e1417"/><circle cx="3" cy="-12" r="1.7" fill="#ae3019"/></g>
+ <g id="mei"><use href="#meiPetal"/><use href="#meiPetal" transform="rotate(72)"/><use href="#meiPetal" transform="rotate(144)"/><use href="#meiPetal" transform="rotate(216)"/><use href="#meiPetal" transform="rotate(288)"/><circle r="6" fill="#ed8a30" stroke="#fff4b4" stroke-width="2"/><circle r="2.8" fill="#b62f15"/></g>
+ <g id="branch" fill="url(#goldfoil)">
+  <path d="M-10 89Q29 81 70 45L86 42Q117 42 152 20L162 21Q122 48 79 51L55 66L80 60L115 76L133 77L114 79L78 67L44 74L-10 104Z"/>
+  <path d="M19 78L52 31L90 22L105 8L91 26L57 35L44 58L64 45ZM105 45L128 57L164 52L179 33L166 54L126 61Z"/>
+  <path d="M77 65q0 16 26 31Q82 96 77 65M47 42Q34 38 35 17Q50 25 47 42M135 30q-4-14 9-22q2 13-9 22M127 59Q136 72 148 65Q141 58 127 59"/>
+  <use href="#mei" transform="translate(48 62) scale(.67) rotate(-12)"/><use href="#mei" transform="translate(98 41) scale(.56) rotate(13)"/><use href="#mei" transform="translate(64 27) scale(.36) rotate(7)"/><use href="#mei" transform="translate(167 19) scale(.41) rotate(18)"/><use href="#mei" transform="translate(113 79) scale(.4) rotate(17)"/>
+  <circle cx="178" cy="34" r="3.6"/><circle cx="132" cy="77" r="3.6"/><circle cx="105" cy="9" r="4.2"/>
+ </g>
+ <g id="swell" stroke-linejoin="round">
+  <path d="M-20 12C73 13 68 90 154 86 252 82 253 188 385 156 485 130 519 257 706 238V304H-20Z" fill="url(#silhouette)" stroke="url(#goldfoil)" stroke-width="1.35"/>
+  <path d="M-20 26C64 19 75 109 154 100 250 90 258 201 390 169 496 143 522 274 706 245" fill="none" stroke="#ffae44" stroke-width="1"/>
+  <g fill="none" stroke="url(#goldfoil)" opacity=".76">{{WAVES}}</g>
+  <path d="M-24 94Q35 64 100 125C143 154 198 107 257 172C313 234 372 178 422 219 500 267 595 298 735 255L750 330H-24Z" fill="url(#silhouette2)" stroke="url(#goldfoil)" stroke-width="1.8"/>
+  <path d="M-24 101Q36 71 99 132C144 161 197 114 256 179C317 242 368 184 420 225 485 261 544 284 605 282" fill="none" stroke="#ffc966" stroke-width=".9"/>
+  <path d="M-30 169C55 101 100 225 154 211 249 189 271 302 374 259Q413 246 500 309L-30 317Z" fill="url(#silhouette)" stroke="url(#goldfoil)" stroke-width="2"/>
+  <path d="M-30 178C55 110 100 234 154 220 249 198 271 311 374 268Q413 255 500 318" fill="none" stroke="url(#goldfoil)" stroke-width="1"/>
+  <g fill="none" stroke="url(#goldfoil)" opacity=".78">{{CURLS}}</g>
+  <g color="#ffd883"><use href="#littlecloud" transform="translate(13 109) scale(.87)" opacity=".8"/><use href="#littlecloud" transform="translate(212 151) scale(-.71 .71)" opacity=".78"/></g>
+ </g>
+</defs>
+</svg>
+<div class="sky">{{CONFETTI}}</div>
+<svg class="lamp l1" viewBox="0 -100 150 320"><use href="#lamp"/></svg>
+<svg class="lamp l2" viewBox="0 -100 150 320"><use href="#lamp"/></svg>
+<svg class="lamp l3" viewBox="0 -100 150 320"><use href="#lamp"/></svg>
+<svg class="lamp l4" viewBox="0 -100 150 320"><use href="#lamp"/></svg>
+<div class="firework fw1">{{FLOWER}}</div><div class="firework fw2">{{FLOWER}}</div><div class="firework fw3">{{FLOWER}}</div><div class="firework fw4">{{FLOWER}}</div>
+<svg class="branch left" viewBox="0 0 190 105"><use href="#branch"/></svg>
+<svg class="branch right" viewBox="0 0 190 105"><use href="#branch"/></svg>
+<svg class="ground left" viewBox="0 0 710 300"><use href="#swell"/></svg>
+<svg class="ground right" viewBox="0 0 710 300"><use href="#swell"/></svg>
+</div>

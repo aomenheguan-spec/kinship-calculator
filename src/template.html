@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8e091c">
+<title>亲戚计算器 · 新春版</title>
+<link rel="icon" href="data:image/svg+xml;base64,{{LIONCODE}}">
+<style>
+@font-face{font-family:Spring;src:url(data:font/woff2;base64,{{FONT}}) format('woff2');font-display:swap}
+{{CSS}}
+</style>
+</head>
+<body>
+{{ART}}
+<main>
+ <header class="heading">
+  <svg viewBox="0 0 88 45" aria-hidden="true"><use href="#littlecloud"/></svg>
+  <h1 data-heading="亲戚计算器">亲戚计算器</h1><span class="seal">新春</span>
+  <svg viewBox="0 0 88 45" aria-hidden="true"><use href="#littlecloud"/></svg>
+ </header>
+ <section id="calc" aria-label="亲戚计算器">
+  <div class="tools">
+   <div class="gender" role="group" aria-label="我的性别"><span>我是</span>
+    <div class="switch"><button id="male" aria-pressed="true">{{i:male}}男</button><button id="female" aria-pressed="false">{{i:female}}女</button></div>
+   </div>
+   <div class="tool-right">
+    <button id="motion" aria-label="新春动效" aria-pressed="false" title="新春动效"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+     <path d="M9.4 5.5c.8 5.2 2.4 7 7.2 7.8-4.8.8-6.4 2.6-7.2 7.9-.8-5.3-2.4-7.1-7.2-7.9 4.8-.8 6.4-2.6 7.2-7.8Z"/>
+     <path class="on" d="M18 2v7m-3.5-3.5h7M19.5 15v5M17 17.5h5"/><path class="off" d="M3 2l18 20"/>
+    </svg></button>
+    <button id="records" aria-haspopup="dialog">{{i:history}}查询记录</button>
+   </div>
+  </div>
+  <div class="screen" id="screen">
+   <svg class="scenery" viewBox="0 0 310 150" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+     <defs><linearGradient id="sunglow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd785"/><stop offset="1" stop-color="#fff0c9"/></linearGradient></defs>
+     <circle cx="205" cy="110" r="96" fill="none" stroke="#ecc280" stroke-width="1.1"/><circle cx="205" cy="110" r="90" fill="url(#sunglow)"/>
+     <g fill="none" stroke="#e8a749" stroke-width="1" opacity=".54"><circle cx="205" cy="110" r="101" stroke-dasharray="1 5" stroke-width="3"/></g>
+     <g color="#efab52"><use href="#littlecloud" transform="translate(53 60) scale(.8)"/><use href="#littlecloud" transform="translate(280 37) scale(.55)"/></g>
+     <path d="M0 151Q15 139 55 133C80 130 78 100 115 102Q124 64 175 83Q199 100 215 99C234 104 259 48 322 74V151Z" fill="#f8c979" fill-opacity=".42" stroke="#e9a747" stroke-width="1"/>
+     <path d="M15 152C68 124 74 153 100 125S166 105 189 140 269 56 328 98V152Z" fill="#ffe7ac" stroke="#fffbdf" stroke-width="3"/>
+     <path d="M29 152C68 130 90 168 119 144S169 111 199 143 295 90 327 126V154Z" fill="#f8bb65" stroke="#f0ad50" stroke-width="2"/>
+   </svg>
+   <div class="maskot" aria-hidden="true">{{LION}}</div>
+   <div id="display" role="status" aria-live="polite" aria-atomic="true">
+    <div id="chain" hidden></div>
+    <div id="answer"><span id="perspective" hidden></span><strong id="title">我该怎么叫？</strong></div>
+    <div id="detail">从“我”开始，依次点击下方亲人</div>
+   </div>
+   <div class="age" role="group" aria-label="对方与我相比" hidden><span>对方</span><button data-age="older">比我大</button><button data-age="younger">比我小</button></div>
+  </div>
+  <div id="keys" aria-label="选择亲人"></div>
+  <div class="actions">
+   <button id="reset">{{i:clear}}清空</button>
+   <button id="back">{{i:undo}}退一步</button>
+   <button id="invert" aria-pressed="false">{{i:swap}}<span>对方怎么叫我</span></button>
+  </div>
+ </section>
+ <section class="shortcuts" aria-label="快捷查询">
+  <span class="try">{{i:idea}}试一试</span>
+  <button data-route="f,ob">爸爸的哥哥</button>
+  <button data-route="m,lb,w">舅舅的老婆</button>
+  <button data-route="f,os,d">姑姑的女儿</button>
+ </section>
+ <div id="toast" role="status" hidden></div>
+</main>
+<dialog id="history" aria-labelledby="historylabel">
+ <div class="dialog-title"><h2 id="historylabel">{{i:history}}查询记录</h2><button id="close" aria-label="关闭">{{i:close}}</button></div>
+ <div class="log-scroll"><div id="log"></div></div>
+ <div class="dialog-footer"><span>仅保存在本机，最多 20 条</span><button id="wipe">{{i:trash}}清空记录</button></div>
+</dialog>
+<script>{{LIB}}</script>
+<script>{{ENGINE}}
+{{PORTRAITS}}
+{{APP}}</script>
+<script type="text/plain" id="licenses">{{LICENSES}}</script>
+</body>
+</html>

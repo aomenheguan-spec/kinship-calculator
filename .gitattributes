@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.woff2 binary
+index.html linguist-generated=true
+vendor/** linguist-vendored=true
