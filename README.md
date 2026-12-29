@@ -4,13 +4,15 @@
 
 从「我」出发，按顺序点亲人的头像，页面就会显示称呼。遇到堂哥、堂弟这类需要看年龄的关系，再选一下长幼。想知道对方怎么称呼你，点一下金色按钮就能换个角度看。
 
-**[下载单文件版](https://github.com/aomenheguan-spec/kinship-calculator/raw/refs/heads/main/index.html)** · [手机图解](#手机图解) · [常见称呼](#常见称呼) · [开发与测试](#开发与测试)
+**[在线使用亲戚计算器](https://aomenheguan-spec.github.io/kinship-calculator/)** · **[下载单文件版](https://github.com/aomenheguan-spec/kinship-calculator/raw/refs/heads/main/index.html)** · [手机图解](#手机图解) · [常见称呼](#常见称呼) · [开发与测试](#开发与测试)
 
 ![电脑端首页：红金灯笼、醒狮和十个亲人头像，下方可以直接试算三个例子](docs/images/desktop.png)
 
 ## 怎么打开
 
-下载 `index.html`，用浏览器打开就能查。**只需要这一个文件**，字体、插画和称谓库都在里面，断网也能用。如果看到的是代码，请在 [文件页](index.html) 点击右上角的 **Download raw file** 下载，再打开保存的文件。
+直接用手机或电脑打开 [在线版](https://aomenheguan-spec.github.io/kinship-calculator/)，无需登录 GitHub。把这个链接发给亲友，他们也能直接使用。
+
+想离线使用，可以下载 `index.html`，用浏览器打开就能查。**只需要这一个文件**，字体、插画和称谓库都在里面，断网也能用。如果看到的是代码，请在 [文件页](index.html) 点击右上角的 **Download raw file** 下载，再打开保存的文件。
 
 第一次用可以直接点底部的「爸爸的哥哥」「舅舅的老婆」或「姑姑的女儿」，看看结果是怎么来的。
 
